@@ -1,3 +1,23 @@
+### Contribution animation
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/satyasenk2004/satyasenk2004/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/satyasenk2004/satyasenk2004/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    width="100%"
+    alt="GitHub contribution animation"
+    src="https://raw.githubusercontent.com/satyasenk2004/satyasenk2004/output/github-contribution-grid-snake.svg"
+  />
+</picture>
+
+---
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:38251F,100:FF885C&height=210&section=header&text=Rammohan%20Satyasen%20Kollipara&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%26%20Full-Stack%20Software%20Engineer&descAlignY=60&descSize=17" alt="Rammohan Satyasen Kollipara" />
